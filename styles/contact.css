@@ -1,0 +1,14 @@
+#email {
+    border: 1px solid darkblue;
+}
+
+textarea#mess {
+    border: 1px solid darkblue;
+    outline: none;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+footer.footer-content {
+    margin-top: 500px;
+}

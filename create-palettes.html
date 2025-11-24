@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creation - New Palettes</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/signin.css">
+    <link rel="stylesheet" href="styles/create-palettes.css">
+</head>
+<body>
+    <header class="header-content">
+        <img src="images\color_schemes_logo-removebg-preview (1).png" width="90px" height="65px"/>
+        <nav class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="color_scheme.html">Color Theory</a></li>
+            <li><a href="color-inspire.html">Color Inspiration</a></li>
+            <li><a href="signin.html">Sign In</a></li>/
+            <li><a href="register.html">Register</a></li>
+        </nav>
+    </header>
+
+    <aside>
+        <ul class="color-scheme-list">
+            <li id="mono" onclick="monoClick()">Monochromatic</li>
+            <li id="ana" onclick="anaClick()">Analogous</li>
+            <li id="comple" onclick="compleClick()">Complementary</li>
+            <li id="tria" onclick="triaClick()">Triadic</li>
+            <li id="splitCom" onclick="splitClick()">Split Complementary</li>
+        </ul>
+    </aside>
+
+    <main>
+        <div class="main-content">
+            <div style="background-color: hotpink;">Color 1</div>
+            <div style="background-color: gold;">Color 2</div>
+            <div style="background-color: orange;">Color 3</div>
+            <div style="background-color: cyan;">Color 4</div>
+            <div style="background-color: skyblue;">Color 5</div>
+        </div>
+        
+        <div>
+            <button>Change Palette</button>
+            <br>
+            <label for="color-picker">Your Color: </label>
+            <input type="color" id="color-picker">
+            </div>  
+    </main>
+
+    <footer class="footer-content">
+        <div class="about-content">
+            <p class="about">Color schemes provide you a several colors that are essential to your desired or ongoing projects. This could be your inspiration for having the right colors for your designs.</p>
+        </div>
+
+        <div class="useful-links">
+            <li><a href="color_scheme.html">Color Schemes</a></li>
+            <li><a href="plus-colors.html">Plus Useful Colors</a></li>
+            <li><a href="resources.html">Resources for Colors</a></li>
+        </div>
+
+        <div>
+            <i class="fa-regular fa-facebook">Facebook</i>
+            <i class="fa-regular fa-github">Github</i>
+            <i class="fa-regular fa-instagram">Instagram</i>
+        </div>
+
+    </footer>
+
+    <script src="scripts/index.js">
+      
+    </script>
+</body>
+</html>

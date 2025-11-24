@@ -1,0 +1,32 @@
+.primary-colors div, .secondary-colors div, .tertiary-colors div, .rgb-color-wheel div, .cmy-color-wheel div, .ryb-color-wheel div {
+    width: 200px;
+    display: inline-block;
+}
+
+.secondary-colors, .rgb-color-wheel, .cmy-color-wheel {
+    margin: 70px 0;
+}
+
+/* for the selection */
+.primary-colors div p::selection {
+    background-color: hotpink;
+    color: white;  
+}
+
+.create-palettes {
+    margin-top: 30px;
+    border: none;
+    background-color:  rgb(33, 84, 160);
+    color: white;
+    width: 30%;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 725px) {
+    .create-palettes {
+        width: 80%;
+    }
+}
+
+

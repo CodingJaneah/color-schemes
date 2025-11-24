@@ -1,0 +1,63 @@
+form {
+    background-color: whitesmoke;
+    width: 30%;
+    margin: 0 auto;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+form label {
+    display: block;
+    margin: 8px 0;
+    text-align: left;
+}
+
+form input {
+    width: 100%;
+    padding: 8px 6px;
+    outline: none;
+    margin-bottom: 12px;
+    font-size: 16px;
+    border: 1px solid darkblue;
+}
+
+button[type="submit"] {
+    display: inline;
+    border: none;
+    background-color:#aea7e5;
+    color: black;
+    padding: 8px 15px;
+    width: 100%;
+    font-size: 16px;
+    margin-bottom: 20px;
+    transition: background-color 0.4s ease;
+}
+
+button[type="submit"]:hover {
+    background-color:#555080;
+    color: white;
+}
+
+form {
+    margin-bottom: 50%;
+}
+
+footer.footer-content {
+    margin-top: 700px;
+}
+
+@media screen and (max-width: 725px) {
+    form {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (min-width: 725px) and (max-width: 1250px) {
+    form {
+        width: 60%;
+        margin: 0 auto;
+    }
+}
+
+

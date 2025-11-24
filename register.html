@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Please Register Now</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/signin.css">
+</head>
+<body>
+    <header class="header-content">
+        <img src="images\color_schemes_logo-removebg-preview (1).png" width="90px" height="65px"/>
+        <nav class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="color_scheme.html">Color Theory</a></li>
+            <li><a href="color-inspire.html">Color Inspiration</a></li>
+            <li><a href="signin.html">Sign In</a></li>/
+            <li><a href="register.html">Register</a></li>
+        </nav>
+        <svg id="my-svg-menu" width="50px" height="50px" viewBox="-2.4 -2.4 28.80 28.80" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="0.048"></g><g id="SVGRepo_iconCarrier"> <path d="M4 6H20M4 12H20M4 18H20" stroke="#000000" stroke-width="0.9120000000000001" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+    </header>
+
+    <aside>
+        <ul class="color-scheme-list">
+            <li id="mono" onclick="monoClick()">Monochromatic</li>
+            <li id="ana" onclick="anaClick()">Analogous</li>
+            <li id="comple" onclick="compleClick()">Complementary</li>
+            <li id="tria" onclick="triaClick()">Triadic</li>
+            <li id="splitCom" onclick="splitClick()">Split Complementary</li>
+        </ul>
+    </aside>
+
+    <main>
+    
+        <form>
+            <h1>Please Register First</h1>
+            <label for="username">Your Username</label>
+            <input type="text" name="username" id="username" placeholder="Janeah">
+            <label for="email">Your Email</label>
+            <input type="email" name="email" id="email" placeholder="janeah@gmail.com">
+            <label for="pass">Your Password</label>
+            <input type="password" name="pass" id="pass" placeholder="*******">
+            <label for="pass-con">Confirm Password</label>
+            <input type="password" name="pass-con" id="pass-con" placeholder="*******">
+            <button type="submit">Register Now</button>
+            <span>Already have an account?</span><a href="signin.html"> Sign In</a>
+        </form>
+    </main>
+
+    <footer class="footer-content">
+        <div class="about-content">
+            <p class="about">Color schemes provide you a several colors that are essential to your desired or ongoing projects. This could be your inspiration for having the right colors for your designs.</p>
+        </div>
+
+        <div class="useful-links">
+            <li><a href="color_scheme.html">Color Schemes</a></li>
+            <li><a href="plus-colors.html">Plus Useful Colors</a></li>
+            <li><a href="resources.html">Resources for Colors</a></li>
+        </div>
+
+        <div class="svg-icons">
+            <img src="svgs/facebook-svgrepo-com.svg" alt="svg image" width="40px" height="40px">
+            <img src="svgs/github-svgrepo-com.svg" alt="" width="40px" height="40px">
+            <img src="svgs/instagram-svgrepo-com.svg" alt="" width="40px" height="40px">
+ 
+        </div>
+
+    </footer>
+
+    <script src="scripts/index.js">
+      
+    </script>
+</body>
+</html>

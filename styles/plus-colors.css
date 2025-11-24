@@ -1,0 +1,23 @@
+.main-container div, .sub-container div {
+    display: inline-block;
+    width: 200px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.sub-container {
+    margin-top: 50px;
+}
+
+.sub-container div {
+    color: white;
+    width: 200px;
+    height: auto;
+}
+
+#search {
+    padding: 10px;
+    width: 35%;
+    outline: none;
+    /* border-radius: 5px; */
+}

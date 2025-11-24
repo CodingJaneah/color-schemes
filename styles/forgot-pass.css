@@ -1,0 +1,49 @@
+form {
+    background-color: whitesmoke;
+    width: 500px;
+    height: auto;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#email {
+    width: 100%;
+    padding: 8px 0;
+    outline: none;
+    padding-left: 12px;
+    margin-top: 6px;
+}
+
+button {
+    width: 100%;
+    border: none;
+    background-color:#aea7e5;
+    color: black;
+    padding: 8px 0;
+    margin-top: 8px;
+    transition: background-color 0.4s ease;
+}
+
+button:hover {
+    background-color: #555080;
+    color: white;
+}
+
+footer.footer-content {
+    margin-top: 700px;
+}
+
+@media screen and (max-width: 725px) {
+    form {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (min-width: 725px) and (max-width: 1250px) {
+    form {
+        width: 60%;
+        margin: 0 auto;
+    }
+}

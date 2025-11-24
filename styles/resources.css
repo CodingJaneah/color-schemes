@@ -1,0 +1,110 @@
+.resources-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: 12px;
+    row-gap: 12px;
+}
+
+.resources-container div {
+    width: 300px;
+    height: 210px;
+    background-color: whitesmoke;
+}
+
+#coolors p, #color-hunt p, #contrast p, #adobe p, #pigment p, #colormind p, #culrs p, #color-hex p {
+    text-align: justify;
+    padding: 0 12px;
+    margin: 0;
+}
+
+#coolors #visit-btn, #color-hunt #visit-btn, #contrast #visit-btn, #adobe #visit-btn, #pigment #visit-btn, #colormind #visit-btn, #culrs #visit-btn, #color-hex #visit-btn {
+    border: none;
+    background-color: White;
+    color:  #0066FF;
+    width: 100px;
+    border-radius: 5px;
+    padding: 7px 0;
+}
+
+#coolors {
+    background-color: #0066FF;
+    color: white;
+}
+
+#color-hunt {
+    background-color: #FEED30;
+    color: #FF6868;
+}
+
+#color-hunt #visit-btn {
+    background-color: #FF6868;
+    color: white;
+}
+
+#contrast {
+    background-color: #FFE66D;
+    color: black;
+}
+
+#contrast #visit-btn {
+    background-color: black;
+    color: #FFE66D;
+    margin-top: 12px;
+}
+
+#adobe {
+    background-color: black;
+    color: #D4E2D4;
+}
+
+#adobe #visit-btn {
+    background-color: #D4E2D4;
+    color: black;
+    margin-top: 12px;
+}
+
+#pigment {
+    background-color: #434343;
+    color: #FFFFFF;
+}
+
+#pigment #visit-btn {
+    background-color: #FFFFFF;
+    color: #434343;
+}
+
+#colormind {
+    background-color: #334470;
+    color: #75C373;
+}
+
+#colormind #visit-btn {
+    background-color: #75C373;
+    color: #334470;
+    margin-top: 12px;
+}
+
+#culrs {
+    background-color: #00DCEC;
+    color: #FF0064;
+}
+
+#culrs #visit-btn {
+    background-color: #FF0064;
+    color: #00DCEC;
+    margin-top: 12px;
+}
+
+#color-hex {
+    background-color: whitesmoke;
+    color: black;
+}
+
+#color-hex #visit-btn {
+    background-color: black;
+    color: whitesmoke;
+    margin-top: 12px;
+}
+

@@ -1,0 +1,52 @@
+.cac-btns {
+    margin-top: 30px;
+}
+
+.cac-btns button {
+    width: 120px;
+    border: none;
+    background-color:  rgb(33, 84, 160);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.cac-btns button:hover {
+    background-color:  rgb(22, 69, 139);
+}
+
+.goal {
+    display: flex;
+    justify-content: center;
+    column-gap: 10px;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+
+.main-goal, .whyCoScheme {
+    background-color: whitesmoke;
+    width: 33%;
+    padding: 10px;
+}
+
+.whyCoScheme {
+    width: 50%;
+}
+
+.footer-content {
+    margin-top: 500px;
+}
+
+@media screen and (max-width: 725px) {
+    .goal {
+        flex-direction: column;
+    }
+    .main-goal, .whyCoScheme {
+        width: 90%;
+        margin: auto;
+    }
+    .whyCoScheme {
+        margin-top: 20px;
+    }
+}
