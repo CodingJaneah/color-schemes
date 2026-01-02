@@ -1,0 +1,15 @@
+.par {
+  width: 50%;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 25px;
+}
+
+.color-schemes-type {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
